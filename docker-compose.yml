@@ -1,0 +1,7 @@
+services:
+  inventario-api:
+    build: .
+    container_name: inventario_api_prod
+    ports:
+      - "8085:8080"
+    restart: unless-stopped
